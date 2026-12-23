@@ -2,7 +2,7 @@
 
 ![demo](demo.gif)
 
-A Milk Outside A Bag Of Milk themed desktop shell for Hyprland, written in QML
+A *Milk Outside A Bag Of Milk* themed desktop shell for Hyprland, written in QML
 on [Quickshell](https://quickshell.org). Everything you see comes out of the
 actual game: the bedroom, the girl, her dialogue, the sounds she mutters while
 text scrolls by.
@@ -32,16 +32,16 @@ font in milk red, with the game's talking loop playing while the text
 reveals. The loop starts when a line appears and fades when the typing
 finishes, at the game's own 20 characters per second. Lines show up on
 demand with `SUPER+X`, on a timer every few minutes, and the first time you
-enter each room. Clicking the textbox skips the typewriter, clicking again
+enter each room. Clicking the textbox skips the typewriter; clicking again
 dismisses it.
 
 ## The bar
 
 The bar is drawn from the game's UI kit, dark segments with wobbly
 hand-drawn red frames. Workspace chips are per monitor and come straight
-from the workspace rules in your hyprland config, so DP-3 shows 1 through 5
+from the workspace rules in your Hyprland config, so DP-3 shows 1 through 5
 and DP-2 shows 6 through 10 here. Chips with windows render solid, empty
-ones render hollow, the active one lights up red. There is a clock, volume,
+ones render hollow, and the active one lights up red. There is a clock, volume,
 a voice toggle for Milk-Chan, a control center button, and a music segment
 that appears when something is playing, fed by MPRIS, with the in-game
 radio built in.
@@ -99,7 +99,7 @@ bundle with the ripped assets included. Unpack it on another machine, run
 
 Game audio routes through mpv. The talking loop and click sounds are on by
 default. Room ambience is wired but switched off at the master switch in
-`Sfx.qml`, flip `ambientEnabled` if you want it back.
+`Sfx.qml`; flip `ambientEnabled` if you want it back.
 
 The shell talks to the Hyprland socket directly for workspace jumps, since
 the hyprlua shim mangles bare dispatch strings. Everything here is Arch
